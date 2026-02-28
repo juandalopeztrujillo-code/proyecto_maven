@@ -2,12 +2,12 @@ package co.edu.cesde.jd.models;
 
 public class Person {
 
-    Long userId;
-    String code;
-    String DocumentNumber;
-    String FirstName;
-    String LastName;
-    Boolean status;
+    private Long userId;
+    private String code;
+    private String DocumentNumber;
+    private String FirstName;
+    private String LastName;
+    private Boolean status;
 
     public Long getUserId() {
         return userId;
@@ -67,5 +67,16 @@ public class Person {
 
     public void setStatus(Boolean status) {
         this.status = status;
+    }
+
+    @Override
+    public String toString(){
+        return  "userId= " + userId +
+                "Code= " + code +
+                "DocumentNumber= " + DocumentNumber +
+                "FirstName= " + FirstName +
+                "Lastname= " + LastName +
+                "Status= " + status;
+
     }
 }
