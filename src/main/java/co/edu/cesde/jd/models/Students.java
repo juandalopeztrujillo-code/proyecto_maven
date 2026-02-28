@@ -3,7 +3,7 @@ package co.edu.cesde.jd.models;
 public class Students extends Person{
 
     private String birthDay;
-    public Students(){
+    public Students(long l, String number, String id, String maria, String londoño, boolean b){
         super();
     }
 
