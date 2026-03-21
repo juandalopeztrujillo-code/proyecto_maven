@@ -25,4 +25,17 @@ public class Students extends Person{
                 "StudentBirthDate= " + birthDay + '\'';
     }
 
+    public void getStudentId(long l) {
+    }
+
+    public void add(Students students) {
+    }
+
+    public boolean remove(Students students) {
+        return false;
+    }
+
+    public Long getStudentId() {
+        return 0L;
+    }
 }
