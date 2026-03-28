@@ -1,12 +1,12 @@
 package co.edu.cesde.jd.repository.impl;
 
 import co.edu.cesde.jd.models.Students;
-import co.edu.cesde.jd.repository.studentRepository;
+import co.edu.cesde.jd.repository.StudentRepository;
 
 import java.util.ArrayList;
 import java.util.List;
 
-public class StudentRepositoryInMemory implements studentRepository {
+public class StudentRepositoryInMemory implements StudentRepository {
 
     private List<Students> students;
     private long nextStudentId;

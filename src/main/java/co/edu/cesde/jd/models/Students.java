@@ -2,6 +2,10 @@ package co.edu.cesde.jd.models;
 
 public class Students extends Person{
 
+    private long StudentId;
+
+
+
     private String birthDay;
     public Students(long l, String number, String id, String maria, String londoño, boolean b){
         super();
@@ -38,4 +42,5 @@ public class Students extends Person{
     public Long getStudentId() {
         return 0L;
     }
+
 }

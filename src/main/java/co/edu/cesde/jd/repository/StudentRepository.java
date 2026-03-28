@@ -4,7 +4,7 @@ import co.edu.cesde.jd.models.Students;
 
 import java.util.List;
 
-public interface studentRepository {
+public interface StudentRepository {
 
     Students create(Students students);
 
@@ -23,4 +23,8 @@ public interface studentRepository {
     List<Students> findAll();
 
     boolean existsById(Long studentsId);
+
+    default boolean existsByDocumentNumber(String documentNumber) {
+        return false;
+    }
 }
